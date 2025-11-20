@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Добавить запись</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container form-page">
+<a class="back" href="index.html">← Назад</a>
+<h2>Добавить запись</h2>
+<div class="card form-card">
+<div class="field">
+<label class="label">Тип записи</label>
+<div class="type-row">
+<button id="typeIncome" class="type-btn active">💰 Доход</button>
+<button id="typeExpense" class="type-btn">💸 Расход</button>
+</div>
+</div>
+<div class="field">
+<label class="label">Сумма</label>
+<input id="amount" type="number" step="0.01" placeholder="0.00">
+</div>
+<div class="field">
+<label class="label">Категория</label>
+<select id="category">
+<option value="">Выберите категорию</option>
+<option>Еда</option>
+<option>Транспорт</option>
+<option>Развлечения</option>
+<option>Одежда</option>
+<option>Зарплата</option>
+<option>Прочее</option>
+</select>
+</div>
+<div class="field">
+<label class="label">Комментарий</label>
+<textarea id="comment" placeholder="Добавьте описание (необязательно)"></textarea>
+</div>
+<div class="field">
+<button id="saveBtn" class="save-btn">💾 Сохранить</button>
+</div>
+</div>
+</main>
+<script src="script.js"></script>
+<script>
+(function(){
+const params=new URLSearchParams(location.search);
+const t=params.get('type');
+if(t==='expense'){
+document.getElementById('typeIncome').classList.remove('active');
+document.getElementById('typeExpense').classList.add('active');
+}
+})();
+</script>
+</body>
+</html>

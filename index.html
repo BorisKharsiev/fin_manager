@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Менеджер личных финансов</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<div class="top-inner">
+<div class="logo">💼</div>
+<div class="title-block">
+<h1>Менеджер личных финансов</h1>
+<p class="subtitle">Управляйте своими доходами и расходами</p>
+</div>
+</div>
+<div class="balance-card">
+<div class="balance-title">Текущий баланс</div>
+<div id="balanceAmount" class="balance-amount">0 ₽</div>
+<div class="balance-row">
+<div class="col">
+<div class="small">Доходы</div>
+<div id="totalIncome" class="small-value">+0 ₽</div>
+</div>
+<div class="col">
+<div class="small">Расходы</div>
+<div id="totalExpense" class="small-value">-0 ₽</div>
+</div>
+</div>
+</div>
+</header>
+<main class="container">
+<div class="cards-grid">
+<a class="card" href="add.html">
+<div class="card-icon">📥</div>
+<div class="card-title">Доходы</div>
+<div class="card-sub">Добавить доход</div>
+</a>
+<a class="card" href="add.html?type=expense">
+<div class="card-icon">📤</div>
+<div class="card-title">Расходы</div>
+<div class="card-sub">Добавить расход</div>
+</a>
+<a class="card" href="stats.html">
+<div class="card-icon">📊</div>
+<div class="card-title">Статистика</div>
+<div class="card-sub">Просмотр аналитики</div>
+</a>
+<a class="card" href="settings.html">
+<div class="card-icon">⚙️</div>
+<div class="card-title">Настройки</div>
+<div class="card-sub">Параметры приложения</div>
+</a>
+</div>
+</main>
+<footer class="footer">
+<div>© 2025 Менеджер личных финансов v1.0</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
